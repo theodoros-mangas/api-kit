@@ -46,8 +46,8 @@ This repository shows how to structure that cleanly.
 ## Installation
 
 ```bash
-git clone <repo-url>
-cd api-client-kit
+git clone https://github.com/theodoros-mangas/api-kit.git
+cd api-kit
 
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
